@@ -1,0 +1,5 @@
+# The demo and the tests run on the standard library alone.
+flask>=3.0          # the Instagram webhook
+waitress>=3.0       # serves the webhook (without it Flask's built-in server is used)
+reportlab>=4,<5     # invoice and brief PDFs (without it they are written as HTML)
+anthropic>=1.0      # Claude through the API (not needed on the Claude Code CLI backend)

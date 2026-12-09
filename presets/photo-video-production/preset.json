@@ -1,0 +1,132 @@
+{
+  "id": "photo-video-production",
+  "name": "Photo and video production agency",
+  "summary": "A studio that shoots product photos, lifestyle images and short videos for brands. Leads arrive by Instagram DM and email, every job starts with a creative brief, and work is quoted per shoot.",
+  "agency": {
+    "name": "Example Studio",
+    "owner": "Alex",
+    "website": "https://example.com",
+    "email_signoff": "Alex\nExample Studio",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "language": "en"
+  },
+  "services": [
+    {"id": "packshot", "name": "White-background product photos", "unit": "per image", "price": 35, "description": "Clean e-commerce images on white, retouched and sized for your shop or marketplace. Minimum order of 10 images."},
+    {"id": "styled", "name": "Styled product photography", "unit": "half day", "price": 650, "description": "Products shot with props, surfaces and light built around your brand. Around 10 to 15 finished images from a half day."},
+    {"id": "lifestyle", "name": "Lifestyle shoot with a model", "unit": "day", "price": 1800, "description": "A full day on set or on location with a model, for campaign and social images. Model and location fees are quoted separately."},
+    {"id": "reel", "name": "Short product video", "unit": "per video", "price": 450, "description": "A 15 to 30 second vertical video for social or ads: planned, shot, edited and colour graded, with licensed music."},
+    {"id": "content-package", "name": "Monthly content package", "unit": "month", "price": 1500, "description": "A fixed set of new photos and videos every month, planned a month ahead, for brands that post every week."},
+    {"id": "retouching", "name": "Advanced retouching", "unit": "per image", "price": 20, "description": "Composite work, colour changes and heavy clean-up beyond the standard retouch that every image already gets."}
+  ],
+  "lead": {
+    "keywords": ["price", "pricing", "prices", "quote", "cost", "rate", "rates", "budget", "book", "booking", "shoot", "photos", "photography", "photographer", "video", "videographer", "reel", "content", "campaign", "product", "launch", "availability", "available", "packshot", "lookbook"],
+    "qualify": [
+      "What the product is and what the brand sells",
+      "How many products or variants need shooting",
+      "What kind of images or video they want: white background, styled, lifestyle with a model, short video",
+      "Where the images will be used: own website, a marketplace, paid ads, social, print",
+      "The date they need the finished files by",
+      "Whether the products can be shipped to the studio"
+    ],
+    "not_leads": [
+      "Models, assistants and photographers looking for work or test shoots",
+      "Suppliers and agencies pitching their own services (SEO, followers, printing, software)",
+      "Requests to shoot for free in exchange for products or exposure",
+      "Giveaways, chain messages and obvious spam",
+      "Friends and personal chat that is not about a job"
+    ],
+    "reply_limit": 15,
+    "reply_delay_seconds": [40, 180]
+  },
+  "onboarding": {
+    "document": "Creative brief",
+    "sections": [
+      {"id": "overview", "title": "Project overview", "ask": "The brand, the product, why this shoot is happening now and what the images need to achieve."},
+      {"id": "deliverables", "title": "Deliverables", "ask": "Exactly what is delivered: number of photos and videos, formats, aspect ratios, file types and sizes for each place they will be used."},
+      {"id": "shot_list", "title": "Shot list", "ask": "Every shot as its own line: product, angle or framing, background or setting, and anything that must be visible."},
+      {"id": "look_and_feel", "title": "Look and feel", "ask": "Mood, light, colour palette and the references the client sent or named. Only real references: never describe one that was not provided."},
+      {"id": "styling", "title": "Styling, props and people", "ask": "Props, surfaces and sets to source, any model or hand model, wardrobe, and who is providing each item."},
+      {"id": "usage", "title": "Usage and licence", "ask": "Where and for how long the client may use the images, and anything excluded from the agreed fee."},
+      {"id": "logistics", "title": "Logistics", "ask": "How and when products reach the studio, shoot date or window, location, who attends, and where products go afterwards."},
+      {"id": "timeline", "title": "Approvals and timeline", "ask": "Who signs off, how many rounds of changes are included, when proofs arrive and when final files are due."}
+    ]
+  },
+  "tracker": {
+    "stages": ["enquiry", "quoted", "booked", "brief approved", "in production", "delivered", "paid"]
+  },
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 50,
+    "terms_days": 14,
+    "tax_label": "Tax",
+    "tax_percent": 0,
+    "notes": "A 50% deposit secures the shoot date. The balance is due when the final files are delivered."
+  },
+  "prospecting": {
+    "ideal_client": "Young product brands that sell online and are about to need new images: a launch, a rebrand, a new range, a first marketplace listing or a first retail stockist. Founder-led, roughly 1 to 30 people, with a physical product and photos that do not yet match its quality.",
+    "sectors": {
+      "beauty-skincare": {"label": "Beauty and skincare", "queries": ["new independent skincare brand launch", "indie beauty brand new product range"]},
+      "food-drink": {"label": "Food and drink", "queries": ["new craft drinks brand launch", "small batch food brand new product"]},
+      "home-fragrance": {"label": "Candles, fragrance and homeware", "queries": ["independent candle brand new collection", "new homeware brand launch"]},
+      "jewellery-accessories": {"label": "Jewellery and accessories", "queries": ["independent jewellery brand new collection", "new accessories label launch"]},
+      "fashion": {"label": "Clothing and footwear", "queries": ["new independent clothing label launch", "sustainable fashion startup first collection"]},
+      "wellness": {"label": "Wellness and supplements", "queries": ["new supplements brand launch", "wellness startup new product"]}
+    },
+    "sources": [
+      {"id": "crowdfunding", "how": "Live and recently funded product campaigns on crowdfunding sites: a funded product needs launch images within months."},
+      {"id": "trade-fairs", "how": "Exhibitor lists of consumer and trade fairs in the sector, especially first-time exhibitors and newcomer areas."},
+      {"id": "awards", "how": "Shortlists and winners of small-business and product awards from the last twelve months."},
+      {"id": "marketplaces", "how": "New and featured sellers on curated independent marketplaces."},
+      {"id": "launch-press", "how": "Trade press and local business news about product launches, funding rounds and new stockists."},
+      {"id": "retail-open-calls", "how": "Brands selected in retailers' open calls and accelerator cohorts for young brands."},
+      {"id": "markets", "how": "Trader lists of makers' markets and pop-up events."},
+      {"id": "search-snippets", "how": "Instagram profiles as they appear in web search results. Read the snippet only; never open the social network itself."}
+    ],
+    "exclude": [
+      "Established brands with an in-house studio or a retained agency",
+      "Agencies, resellers and dropshipping stores",
+      "Anyone who is already a client or has already been contacted",
+      "Brands with no product on sale or on pre-order yet",
+      "Brands whose current images are already strong"
+    ],
+    "opener_max_chars": 600
+  },
+  "news": {
+    "title": "Photography and content digest",
+    "topics": [
+      "Product and still-life photography technique",
+      "Marketplace and social platform image and video rules",
+      "Lighting, cameras and lenses that matter for studio work",
+      "Short-form video and content trends for brands",
+      "AI tools in imaging and retouching",
+      "Notable campaigns and what they teach"
+    ],
+    "feeds": [
+      {"name": "PetaPixel", "url": "https://petapixel.com/feed/"},
+      {"name": "Fstoppers", "url": "https://fstoppers.com/feed"},
+      {"name": "DIY Photography", "url": "https://www.diyphotography.net/feed/"},
+      {"name": "The Phoblographer", "url": "https://www.thephoblographer.com/feed/"},
+      {"name": "Digital Camera World", "url": "https://www.digitalcameraworld.com/feeds.xml"}
+    ],
+    "items": 6
+  },
+  "marketing": {
+    "audience": "Founders and marketing leads of small and growing product brands who are deciding how to get photos and video made: what it costs, what to ask for, and how to prepare so the shoot goes well.",
+    "post_types": [
+      {"id": "how-to", "what": "A practical guide to one photography or video decision a brand has to make, with the steps and the reasons."},
+      {"id": "pricing-guide", "what": "What a kind of shoot costs and why, with the factors that move the price up or down."},
+      {"id": "platform-specs", "what": "The current image or video requirements of one marketplace or social platform, quoted from its own help pages with the date checked."},
+      {"id": "behind-the-shoot", "what": "How one kind of shot is made: light, surface, props, common mistakes."},
+      {"id": "trend-watch", "what": "One trend in brand imagery from this week's digest and what a small brand can take from it."}
+    ],
+    "schedule": {"Tue": "how-to", "Fri": "pricing-guide"},
+    "pillar_pages": [
+      {"slug": "product-photography", "title": "Product photography", "keyword": "product photography studio"},
+      {"slug": "ecommerce-photography", "title": "E-commerce and marketplace photography", "keyword": "ecommerce product photography"},
+      {"slug": "lifestyle-photography", "title": "Lifestyle and model photography", "keyword": "lifestyle product photography"},
+      {"slug": "product-video", "title": "Product video and reels", "keyword": "product video production"}
+    ]
+  }
+}

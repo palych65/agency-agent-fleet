@@ -1,0 +1,137 @@
+{
+  "id": "marketing-agency",
+  "name": "Marketing agency",
+  "summary": "An agency that runs social media, paid social and search ads, email marketing and content for small and growing businesses. Leads arrive by Instagram DM and email, most work is a monthly retainer billed in advance, and every engagement starts with an audit and a campaign plan.",
+  "agency": {
+    "name": "Example Marketing",
+    "owner": "Alex",
+    "website": "https://example.com",
+    "email_signoff": "Alex\nExample Marketing",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "language": "en"
+  },
+  "services": [
+    {"id": "audit", "name": "Marketing audit and 90-day plan", "unit": "per audit", "price": 950, "description": "A review of your ad accounts, social profiles, email list, website tracking and analytics, with written findings and a prioritised 90-day plan. Read-only access is all we need. Delivered about two weeks after access is granted."},
+    {"id": "social-management", "name": "Social media management", "unit": "month", "price": 1200, "description": "Planning, writing, design and scheduling of 12 posts a month across two platforms, replies to comments and messages on working days, and a monthly report. You approve every post before it is published."},
+    {"id": "paid-social", "name": "Paid social ads management", "unit": "month", "price": 1100, "description": "Campaign build, audience and creative testing, weekly checks and a monthly report on Meta, TikTok or LinkedIn, for ad spend up to $5,000 a month. Ad spend is separate and paid by you directly to the platform."},
+    {"id": "search-ads", "name": "Search ads management", "unit": "month", "price": 1000, "description": "Google Ads and Microsoft Ads: keyword research, campaign structure, ad copy, negative keywords, budget and bid management and a monthly report, for ad spend up to $5,000 a month. Ad spend is separate and paid by you directly to the platform."},
+    {"id": "email-marketing", "name": "Email marketing", "unit": "month", "price": 900, "description": "Four campaigns a month written, designed and sent from your own email platform, upkeep of your automated emails (welcome, abandoned basket, win-back), list hygiene and a monthly report."},
+    {"id": "campaign-setup", "name": "Campaign setup", "unit": "per campaign", "price": 1500, "description": "A one-off build for a launch or a new channel: account structure, conversion tracking, audiences, the first set of ads or emails and a handover document, ready for you or us to run."},
+    {"id": "content", "name": "Blog and website content", "unit": "per article", "price": 350, "description": "A researched article of about 1,200 words written for a search term your customers use, with headings, meta title and description, and one round of changes."}
+  ],
+  "lead": {
+    "keywords": ["price", "pricing", "prices", "quote", "cost", "rate", "rates", "budget", "retainer", "package", "packages", "proposal", "audit", "marketing", "ads", "advertising", "ppc", "campaign", "leads", "seo", "newsletter", "strategy", "management", "manage", "agency", "services", "hire", "launch", "growth"],
+    "qualify": [
+      "What the business sells, to whom, and where: local, national or online only",
+      "What they want help with: social media, paid social ads, search ads, email, content, or an audit because they are not sure",
+      "What they are doing now: which channels are live, who runs them, and what is and is not working",
+      "The goal in their own words and the number behind it: enquiries, sales, bookings or sign-ups",
+      "The monthly budget as two figures: what they can spend on ads, paid to the platforms, and what they can spend on agency fees",
+      "Whether the website takes orders or enquiries, and whether those are tracked today",
+      "When they want to start, and any date driving it: a launch, a season, an event"
+    ],
+    "not_leads": [
+      "Freelancers, designers, media buyers and job seekers looking for work or internships",
+      "Suppliers and agencies pitching their own services (lead lists, followers, link building, white-label work, software)",
+      "Requests to work for free, for commission only or for a share of sales",
+      "Influencers and creators asking for paid collaborations",
+      "Giveaways, chain messages and obvious spam",
+      "Friends and personal chat that is not about a job"
+    ],
+    "reply_limit": 15,
+    "reply_delay_seconds": [40, 180]
+  },
+  "onboarding": {
+    "document": "Campaign plan",
+    "sections": [
+      {"id": "goals", "title": "Goals and success measures", "ask": "The business goal in the client's own words, the numbers that define success (for example enquiries a month, cost per enquiry, revenue from email), where each number stands today and the aim. Aims are targets, never promises."},
+      {"id": "audience", "title": "Audience", "ask": "Who the work is aimed at: customer types, locations, what they care about, what stops them buying, and who should be left out."},
+      {"id": "offer", "title": "Offer and message", "ask": "What is being promoted, the price or starting point, why someone would choose it, the proof the client can supply, and any claims that must not be made."},
+      {"id": "channels", "title": "Channels and scope", "ask": "Each channel in scope as its own line: platform, what is done on it each month and how often. Then what is out of scope."},
+      {"id": "budget", "title": "Budget", "ask": "The monthly agency fee from the accepted quote and the monthly ad spend as two separate figures, the ad spend split by platform, and a line confirming that ad spend is paid by the client directly to each platform."},
+      {"id": "creative", "title": "Content and creative", "ask": "What has to be made and who makes it: copy, images, video, landing pages. What the client supplies (brand guide, photos, product details) and by when."},
+      {"id": "tracking", "title": "Tracking and reporting", "ask": "Which actions count as a conversion, what tracking is in place and what is missing, what the monthly report contains, when it is sent and who receives it."},
+      {"id": "access", "title": "Accounts and access", "ask": "Every account the agency needs, who owns it, the role requested and whether access has been granted: ad accounts, pages and profiles, analytics, tag manager, email platform, website. Access is by invitation to a partner or user role, never a shared password."},
+      {"id": "timeline", "title": "Timeline and approvals", "ask": "Start date, setup period, first launch, review dates, who approves content and ads on the client side, how long approval takes, the minimum term and the notice period."}
+    ]
+  },
+  "tracker": {
+    "stages": ["enquiry", "audit", "quoted", "signed", "onboarding", "plan approved", "live", "reported", "paid"]
+  },
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 100,
+    "terms_days": 7,
+    "tax_label": "Tax",
+    "tax_percent": 0,
+    "notes": "Retainers are invoiced monthly in advance and work starts once the first month is paid; audits and campaign setups are invoiced in full before they start. Ad spend is paid by the client directly to the ad platforms and never appears on our invoices."
+  },
+  "prospecting": {
+    "ideal_client": "Small and growing businesses, roughly 5 to 50 people, with a working product or service and a clear sign that marketing is about to matter more: a new location, a funding round, a new website or online shop, or a first marketing hire being advertised. Owner-led, or with one marketing person who cannot cover every channel.",
+    "sectors": {
+      "local-services": {"label": "Home and local services", "queries": ["family-owned home services company opens new location", "local trades business launches new website"]},
+      "health-wellness": {"label": "Clinics, dental and wellness practices", "queries": ["new independent dental practice opening", "physiotherapy clinic opens second location"]},
+      "online-shops": {"label": "Independent online shops", "queries": ["independent online shop launches new range", "direct to consumer brand first funding round"]},
+      "hospitality": {"label": "Restaurants, cafes and venues", "queries": ["new independent restaurant opening this month", "independent hotel reopens after refurbishment"]},
+      "professional-services": {"label": "Professional services firms", "queries": ["accounting firm opens new office", "independent law firm rebrand new website"]},
+      "b2b-software": {"label": "B2B software and services", "queries": ["b2b software startup seed round announced", "software startup hiring first marketing manager"]}
+    },
+    "sources": [
+      {"id": "new-openings", "how": "Local business news and chamber of commerce announcements about openings, second locations and relocations: a new site needs customers from its first week."},
+      {"id": "funding-news", "how": "Startup and trade press about funding rounds and product launches: new money usually arrives with growth targets attached."},
+      {"id": "job-adverts", "how": "Public job adverts for a first marketing manager or social media assistant: a business that is hiring for it has a budget and a gap to cover in the meantime."},
+      {"id": "site-launches", "how": "Web designers' public portfolios and launch announcements for new websites and online shops: a new site with no plan for bringing visitors to it."},
+      {"id": "directories", "how": "Local business directories and sector listings: businesses with good reviews and a website that has not kept up."},
+      {"id": "trade-shows", "how": "Exhibitor lists of trade shows and local business expos, especially first-time exhibitors."},
+      {"id": "awards", "how": "Shortlists and winners of small-business and local business awards from the last twelve months."},
+      {"id": "search-snippets", "how": "Social profiles as they appear in web search results: the snippet often shows how active the account is. Read the snippet only; never open the social network itself."}
+    ],
+    "exclude": [
+      "Businesses with an in-house marketing team or a retained agency",
+      "Other marketing, advertising, PR and web agencies, and freelancers",
+      "Anyone who is already a client or has already been contacted",
+      "Businesses with no website or no way to take an order or enquiry online",
+      "Franchise outlets whose marketing is run by head office",
+      "Sectors where ad platforms restrict or ban advertising, such as gambling, tobacco and vaping"
+    ],
+    "opener_max_chars": 600
+  },
+  "news": {
+    "title": "Marketing and advertising digest",
+    "topics": [
+      "Ad platform changes on Meta, Google, TikTok, LinkedIn and Microsoft: features, policies and costs",
+      "Search: ranking updates, AI answers in results and what they do to clicks",
+      "Social platform algorithm, format and feature changes",
+      "Email deliverability, sender requirements and inbox changes",
+      "Tracking, privacy and consent rules and what they mean for measurement",
+      "AI tools in copy, creative and campaign management"
+    ],
+    "feeds": [
+      {"name": "Search Engine Journal", "url": "https://www.searchenginejournal.com/feed/"},
+      {"name": "Social Media Today", "url": "https://www.socialmediatoday.com/feeds/news/"},
+      {"name": "MarTech", "url": "https://martech.org/feed/"},
+      {"name": "Litmus", "url": "https://www.litmus.com/blog/feed/"},
+      {"name": "Jon Loomer Digital", "url": "https://www.jonloomer.com/feed/"}
+    ],
+    "items": 6
+  },
+  "marketing": {
+    "audience": "Owners and marketing leads of small and growing businesses who are deciding how to market themselves: which channels to use, what to spend, whether to hire an agency, and how to tell whether it is working.",
+    "post_types": [
+      {"id": "how-to", "what": "A practical guide to one marketing decision or task a small business faces, with the steps and the reasons."},
+      {"id": "pricing-guide", "what": "What a kind of marketing service or channel costs and why, with the factors that move the price up or down."},
+      {"id": "platform-update", "what": "One current change to an ad, social, search or email platform, quoted from the platform's own announcement or help page with the date checked, and what a small business should do about it."},
+      {"id": "behind-the-work", "what": "How one piece of agency work is actually done: the steps, what the client sees, common mistakes."},
+      {"id": "trend-watch", "what": "One trend in marketing from this week's digest and what a small business can take from it."}
+    ],
+    "schedule": {"Tue": "how-to", "Fri": "pricing-guide"},
+    "pillar_pages": [
+      {"slug": "social-media-management", "title": "Social media management", "keyword": "social media management agency"},
+      {"slug": "paid-ads-management", "title": "Paid social and search ads management", "keyword": "paid ads management agency"},
+      {"slug": "email-marketing", "title": "Email marketing", "keyword": "email marketing agency"},
+      {"slug": "marketing-audit", "title": "Marketing audit and plan", "keyword": "digital marketing audit"}
+    ]
+  }
+}

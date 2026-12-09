@@ -1,0 +1,137 @@
+{
+  "id": "app-development",
+  "name": "App development agency",
+  "summary": "A studio that designs and builds mobile and web apps for startups and businesses. Leads arrive by Instagram DM and email, every build starts with a product spec, and work is quoted as a fixed scope billed by milestone or as a monthly team.",
+  "agency": {
+    "name": "Example Apps",
+    "owner": "Alex",
+    "website": "https://example.com",
+    "email_signoff": "Alex\nExample Apps",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "language": "en"
+  },
+  "services": [
+    {"id": "discovery", "name": "Discovery and scoping", "unit": "fixed fee", "price": 4500, "description": "One to two weeks of workshops and research that end in a written product spec, wireframes of the main flows and a fixed quote for the first release. The spec is yours to keep, whoever builds it."},
+    {"id": "ux-ui", "name": "UX and UI design", "unit": "per project", "price": 7500, "description": "User flows, wireframes and finished screens for one app of up to about 25 screens, with a clickable prototype and design files ready for developers."},
+    {"id": "mvp-mobile", "name": "Mobile app MVP for iOS and Android", "unit": "per project", "price": 45000, "description": "A first release for both platforms from one cross-platform codebase: the core features in the spec, a backend, an admin panel, testing and submission to both app stores. A from price, fixed after discovery."},
+    {"id": "mvp-web", "name": "Web app MVP", "unit": "per project", "price": 30000, "description": "A first release of a web app that works in desktop and mobile browsers: the core features in the spec, user accounts, an admin area, testing and deployment to your own hosting. A from price, fixed after discovery."},
+    {"id": "dev-team", "name": "Ongoing development", "unit": "month", "price": 9500, "description": "A part-time product team (design, development and testing) for an agreed number of days each month, working through your list of features in two-week sprints. Billed monthly on time and materials, with one month's notice."},
+    {"id": "maintenance", "name": "Maintenance and support", "unit": "month", "price": 950, "description": "Monitoring, security and dependency updates, updates for new iOS and Android versions and app store rule changes, and small bug fixes within an agreed response time. New features are quoted separately."},
+    {"id": "audit", "name": "App and code audit", "unit": "fixed fee", "price": 2500, "description": "A written review of an existing app: code quality, architecture, security basics, store compliance and running costs, with a prioritised list of what to fix. The first step before the studio takes over an app built elsewhere."}
+  ],
+  "lead": {
+    "keywords": ["price", "pricing", "prices", "quote", "cost", "estimate", "budget", "rate", "rates", "proposal", "app", "apps", "mobile", "ios", "iphone", "android", "web", "platform", "software", "mvp", "prototype", "build", "develop", "developer", "developers", "development", "startup", "idea", "features", "launch", "redesign", "maintenance", "timeline", "nda", "hire"],
+    "qualify": [
+      "What the app is for, in a sentence or two, and who will use it",
+      "What exists already: an idea, sketches, designs, a prototype, a live app or code from another team",
+      "Which platforms it needs: iPhone, Android, web, or a mix",
+      "The few features the first release cannot launch without",
+      "What it has to connect to: payments, sign-in, maps, an existing system or another company's API",
+      "The budget range they are working with",
+      "The date they are aiming for and what is driving it: a funding round, an event, a contract",
+      "Who makes the decision and who will be the day-to-day contact"
+    ],
+    "not_leads": [
+      "Developers, designers and students looking for jobs, internships or freelance work",
+      "Outsourcing firms, recruiters and vendors pitching their own services (offshore teams, SEO, paid installs, reviews, software)",
+      "Requests to build for free in exchange for equity, revenue share or exposure",
+      "Requests for help with coursework, or with a problem on someone's own phone or account",
+      "Giveaways, chain messages and obvious spam",
+      "Friends and personal chat that is not about a project"
+    ],
+    "reply_limit": 15,
+    "reply_delay_seconds": [40, 180]
+  },
+  "onboarding": {
+    "document": "Product spec",
+    "sections": [
+      {"id": "overview", "title": "Product overview and goals", "ask": "What the product is, the problem it solves, why it is being built now and what the first release needs to prove."},
+      {"id": "users", "title": "Users and roles", "ask": "Each kind of user, what they come to do, and what each role may see and change (for example customer, staff, admin)."},
+      {"id": "in_scope", "title": "Features in scope", "ask": "Every feature of the first release as its own numbered line, written as what a user can do, each with the check that shows it works."},
+      {"id": "out_of_scope", "title": "Out of scope", "ask": "What the first release does not include, named plainly: features left for a later release, platforms not covered, and content or data entry the client handles."},
+      {"id": "platforms", "title": "Platforms and devices", "ask": "iOS, Android, web or a mix; minimum OS versions and browsers; phone, tablet and desktop; languages; offline use; accessibility requirements."},
+      {"id": "integrations", "title": "Integrations, data and accounts", "ask": "Third-party services (payments, sign-in, maps, notifications, analytics), existing systems to connect to, what personal data is stored, and who owns and pays for each account."},
+      {"id": "design", "title": "Design and content", "ask": "Brand assets and references the client actually provided, what design work is included, and who supplies the text, images, translations and legal pages."},
+      {"id": "milestones", "title": "Milestones and timeline", "ask": "The build split into milestones: what is delivered at each, what the client must provide first, and target dates only where the owner has confirmed them."},
+      {"id": "acceptance", "title": "Acceptance and handover", "ask": "How each milestone is tested and signed off, who signs, how bugs are told apart from change requests, the warranty period, and what is handed over at the end: code, accounts, documentation."}
+    ]
+  },
+  "tracker": {
+    "stages": ["enquiry", "quoted", "signed", "discovery", "spec approved", "in development", "testing", "launched", "paid"]
+  },
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 30,
+    "terms_days": 14,
+    "tax_label": "Tax",
+    "tax_percent": 0,
+    "notes": "A 30% deposit starts the project and the rest is invoiced by milestone as each one is accepted. Hosting, app store fees and third-party services are not included: you pay them directly or they are itemised at cost."
+  },
+  "prospecting": {
+    "ideal_client": "Funded startups and established small and mid-sized businesses that are about to need an app built or rebuilt: a new funding round, a product announced with only a landing page, a service business still taking bookings by phone and spreadsheet, or a live app that has not been updated in over a year. Roughly 2 to 100 people, with a named decision-maker, a budget, and no development team of their own.",
+    "sectors": {
+      "funded-startups": {"label": "Recently funded startups", "queries": ["pre-seed startup raises funding to build app", "seed round announced startup launching mobile app"]},
+      "health-fitness": {"label": "Health, fitness and wellbeing", "queries": ["fitness studio group launching member app", "digital health startup pilot new patient app"]},
+      "booking-services": {"label": "Booking-led service businesses", "queries": ["clinic group launching online booking app", "home services company launching customer app"]},
+      "retail-hospitality": {"label": "Retail, food and hospitality", "queries": ["restaurant group launching loyalty app", "independent retailer launching mobile ordering app"]},
+      "education-training": {"label": "Education and training", "queries": ["training provider launching learning app", "edtech startup pilot programme new app"]},
+      "property-field-ops": {"label": "Property, logistics and field operations", "queries": ["property management company launching tenant app", "logistics company new driver app digital operations"]}
+    },
+    "sources": [
+      {"id": "funding-news", "how": "Startup and local business press announcing pre-seed and seed rounds, grants and accelerator places: new money is often earmarked for a first build."},
+      {"id": "accelerators", "how": "Published cohort lists of accelerators, incubators and university venture programmes, especially teams with no technical founder."},
+      {"id": "job-adverts", "how": "Public job adverts for a first mobile or full-stack developer, or for a technical co-founder: a sign that the build has not started and there is no team yet."},
+      {"id": "launch-directories", "how": "Product launch sites, startup directories and waiting-list pages: products announced with a landing page but no app yet."},
+      {"id": "app-store-listings", "how": "Public app store web listings in the sector: apps from a business publisher with no update for over a year or a low rating, where a rebuild or a maintenance plan may be due."},
+      {"id": "tenders-grants", "how": "Public tender portals and grant award lists where an organisation has published a need for an app or a digital service."},
+      {"id": "trade-events", "how": "Exhibitor and speaker lists of sector trade shows and startup events, especially companies announcing a digital product."},
+      {"id": "search-snippets", "how": "Instagram and LinkedIn profiles as they appear in web search results. Read the snippet only; never open the social network itself."}
+    ],
+    "exclude": [
+      "Companies with an in-house development team or a retained agency",
+      "Other agencies, freelancers, outsourcing firms and no-code resellers",
+      "Anyone who is already a client or has already been contacted",
+      "Ideas with no company, funding or budget holder behind them",
+      "Products the app stores would reject, or that need a licence the company does not hold"
+    ],
+    "opener_max_chars": 600
+  },
+  "news": {
+    "title": "App development digest",
+    "topics": [
+      "App Store and Google Play policy, review and fee changes",
+      "New iOS and Android versions and what they require of existing apps",
+      "Cross-platform and web frameworks and the tools used to build apps",
+      "UX and interface patterns that change how apps are designed",
+      "AI features in apps and AI tools in development",
+      "Privacy, security and accessibility rules that apps have to meet"
+    ],
+    "feeds": [
+      {"name": "Apple Developer News", "url": "https://developer.apple.com/news/rss/news.rss"},
+      {"name": "Android Developers Blog", "url": "https://android-developers.googleblog.com/feeds/posts/default"},
+      {"name": "React Native Blog", "url": "https://reactnative.dev/blog/rss.xml"},
+      {"name": "Smashing Magazine", "url": "https://www.smashingmagazine.com/feed/"},
+      {"name": "TechCrunch Apps", "url": "https://techcrunch.com/category/apps/feed/"}
+    ],
+    "items": 6
+  },
+  "marketing": {
+    "audience": "Founders and business owners who are not developers and are deciding how to get an app built: what it costs, how long it takes, what to ask an agency, and how to avoid paying for the same work twice.",
+    "post_types": [
+      {"id": "how-to", "what": "A practical guide to one decision a founder has to make when commissioning an app, with the steps and the reasons."},
+      {"id": "pricing-guide", "what": "What a kind of app or a phase of work costs and why, with the factors that move the price up or down."},
+      {"id": "platform-rules", "what": "One current requirement of an app store or operating system, quoted from its own developer pages with the date checked, and what it means for an app owner."},
+      {"id": "behind-the-build", "what": "How one part of a project is planned and built: the choices, the trade-offs, common mistakes."},
+      {"id": "trend-watch", "what": "One development from this week's digest and what a founder or a small business can take from it."}
+    ],
+    "schedule": {"Tue": "how-to", "Fri": "pricing-guide"},
+    "pillar_pages": [
+      {"slug": "mobile-app-development", "title": "Mobile app development", "keyword": "mobile app development agency"},
+      {"slug": "web-app-development", "title": "Web app development", "keyword": "web app development company"},
+      {"slug": "mvp-development", "title": "MVP development for startups", "keyword": "mvp development for startups"},
+      {"slug": "app-maintenance", "title": "App maintenance and support", "keyword": "app maintenance services"}
+    ]
+  }
+}

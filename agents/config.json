@@ -1,0 +1,82 @@
+{
+  "_comment": "Scheduled agents. 'claude' agents are headless Claude Code runs with their own instructions and a narrow permission list; 'python' agents are plain scripts. Every agent starts disabled: switch one on at a time, after a --dry-run and a --force --preview cycle (see agents/README.md). Times are local, 24-hour.",
+  "runner": {
+    "max_parallel_claude": 1,
+    "slot_wait_minutes": 20
+  },
+  "site": {
+    "_comment": "Where the marketing agents publish. adapter: folder (markdown files for a static site generator), wordpress (REST API, WP_USER + WP_APP_PASSWORD in .env) or webhook (POST to SITE_WEBHOOK_URL).",
+    "adapter": "folder",
+    "folder": {"posts_dir": "data/site/posts", "pages_dir": "data/site/pages"},
+    "wordpress": {"base_url": "", "status": "draft"},
+    "max_posts_per_day": 1,
+    "max_pages_per_week": 2,
+    "crawl_max_pages": 40
+  },
+  "marketing": {
+    "review_rounds": 2
+  },
+  "agents": {
+    "prospector": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 1800,
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "window": ["09:00", "18:00"],
+      "discovery_slots": ["10:30", "14:30"], "finds_per_slot": 3, "daily_cap": 6,
+      "post_to_telegram": false,
+      "model": "claude-sonnet-5-5", "effort": "medium",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch",
+      "max_run_minutes": 25, "max_budget_usd_per_run": 3, "budget_usd_day": 6
+    },
+    "news": {
+      "kind": "python", "enabled": false,
+      "interval_seconds": 3600, "after": "07:30"
+    },
+    "blog-writer": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 3600, "after": "06:30",
+      "model": "claude-opus-5-5", "effort": "high",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch",
+      "max_run_minutes": 40, "max_budget_usd_per_run": 6, "budget_usd_day": 12
+    },
+    "blog-reviewer": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 1800,
+      "model": "claude-sonnet-5-5", "effort": "medium",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep,WebFetch",
+      "max_run_minutes": 20, "max_budget_usd_per_run": 3, "budget_usd_day": 6
+    },
+    "blog-publisher": {
+      "kind": "python", "enabled": false,
+      "interval_seconds": 1800
+    },
+    "site-refresh": {
+      "kind": "python", "enabled": false,
+      "interval_seconds": 21600, "weekday": "Sun", "after": "04:00"
+    },
+    "seo-auditor": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 21600, "weekday": "Sat", "after": "03:00",
+      "model": "claude-sonnet-5-5", "effort": "medium",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch",
+      "max_run_minutes": 30, "max_budget_usd_per_run": 4, "budget_usd_day": 4
+    },
+    "growth": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 21600, "weekday": "Tue", "after": "03:30",
+      "model": "claude-opus-5-5", "effort": "medium",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch",
+      "max_run_minutes": 40, "max_budget_usd_per_run": 6, "budget_usd_day": 6
+    },
+    "site-director": {
+      "kind": "claude", "enabled": false,
+      "interval_seconds": 3600, "after": "21:30",
+      "model": "claude-sonnet-5-5", "effort": "medium",
+      "tools": "Bash,Read,Write,Edit,Glob,Grep",
+      "max_run_minutes": 20, "max_budget_usd_per_run": 3, "budget_usd_day": 6
+    },
+    "director-daily": {
+      "kind": "python", "enabled": false,
+      "interval_seconds": 3600, "after": "07:45"
+    }
+  }
+}

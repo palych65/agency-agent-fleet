@@ -1,0 +1,136 @@
+{
+  "id": "design-studio",
+  "name": "Brand and design studio",
+  "summary": "A studio that designs brand identities, packaging, and marketing and social graphics for small and growing businesses. Leads arrive by Instagram DM and email, every job starts with a design brief, and work is quoted per project with a set number of concept routes and revision rounds.",
+  "agency": {
+    "name": "Example Design",
+    "owner": "Alex",
+    "website": "https://example.com",
+    "email_signoff": "Alex\nExample Design",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "language": "en"
+  },
+  "services": [
+    {"id": "logo-identity", "name": "Logo and brand identity", "unit": "per project", "price": 3200, "description": "A discovery session, two concept routes, and the chosen route developed into a logo in its main layouts, a colour palette and typeface choices. Two rounds of revisions and a one-page style sheet are included."},
+    {"id": "brand-guidelines", "name": "Brand guidelines", "unit": "per document", "price": 1400, "description": "A guidelines document of around 20 pages: logo use, colour values for print and screen, type, imagery and worked examples, so staff and suppliers can apply the brand correctly."},
+    {"id": "packaging", "name": "Packaging design", "unit": "per product", "price": 2200, "description": "Design for one pack: two concept routes, then the chosen route taken to print-ready artwork on your printer's dieline (the flat cutting template). Two rounds of revisions included. Extra sizes and flavours in the same range are quoted separately."},
+    {"id": "social-templates", "name": "Social media template set", "unit": "per set", "price": 850, "description": "Ten to twelve editable templates for posts, stories and covers in your brand style, built in Canva or Figma, with a short guide to using them. One round of revisions included."},
+    {"id": "marketing-item", "name": "Marketing and print design", "unit": "per item", "price": 400, "description": "One designed piece in your existing brand, such as a flyer, menu, brochure spread, presentation master or exhibition banner, supplied print-ready or as a web file. One round of revisions included."},
+    {"id": "retainer", "name": "Monthly design retainer", "unit": "month", "price": 1600, "description": "Up to 20 hours of design each month for campaigns, social graphics and print, planned a month ahead. Unused hours do not carry over."},
+    {"id": "extra-time", "name": "Additional design time", "unit": "per hour", "price": 90, "description": "Extra revision rounds, changes after sign-off and small jobs outside an agreed scope, billed by the hour and agreed before the work is done."}
+  ],
+  "lead": {
+    "keywords": ["price", "pricing", "prices", "quote", "cost", "rate", "rates", "budget", "logo", "brand", "branding", "rebrand", "identity", "packaging", "label", "labels", "design", "designer", "redesign", "guidelines", "templates", "brochure", "flyer", "menu", "artwork", "launch", "project", "hire", "availability", "available"],
+    "qualify": [
+      "What the business does, who it sells to and how long it has been trading",
+      "What needs designing: a new identity, a rebrand, packaging, social templates or one-off marketing pieces",
+      "What exists already: a name, a logo, colours, fonts, guidelines, current packaging",
+      "Where the design will be used: packs on a shelf, a website, social, print, signage",
+      "The date it has to be ready for and what is driving it: a launch, a print slot, an opening, a trade fair",
+      "Who makes the final decision and signs off",
+      "For packaging: how many products, and whether a printer and a dieline are already chosen"
+    ],
+    "not_leads": [
+      "Designers, illustrators and students looking for work, internships or portfolio reviews",
+      "Suppliers and agencies pitching their own services (SEO, followers, printing, software, outsourced design)",
+      "Requests for free concepts, unpaid test designs, pitches or design contests",
+      "Requests to copy another company's logo or packaging",
+      "Giveaways, chain messages and obvious spam",
+      "Friends and personal chat that is not about a job"
+    ],
+    "reply_limit": 15,
+    "reply_delay_seconds": [40, 180]
+  },
+  "onboarding": {
+    "document": "Design brief",
+    "sections": [
+      {"id": "business", "title": "The business and its audience", "ask": "What the business sells, who buys it and where, what those customers choose between, and why this project is happening now."},
+      {"id": "scope", "title": "What is being designed", "ask": "Exactly what the studio is designing and what it is not: new identity or rebrand, which packs, which marketing pieces, and what the finished design has to achieve."},
+      {"id": "deliverables", "title": "Deliverables and formats", "ask": "Every item delivered as its own line, with file types, colour modes and sizes, plus the number of concept routes and revision rounds included."},
+      {"id": "positioning", "title": "Competitors and positioning", "ask": "The competitors the client named, how the client wants to differ from them, the price level, and the three or four words the client used for how the brand should feel."},
+      {"id": "references", "title": "Likes, dislikes and references", "ask": "Designs the client likes and dislikes, each with the reason they gave. Only real references the client sent or named: never describe one that was not provided."},
+      {"id": "mandatories", "title": "Mandatory elements", "ask": "What must be kept or included: existing logo, colours or name, legal and pack text, barcodes, certification marks, languages, and who supplies each one."},
+      {"id": "production", "title": "Print and production", "ask": "The printer and dieline if chosen, materials and finishes, who manages print, and which font or stock image licences the client will need to buy."},
+      {"id": "timeline", "title": "Timeline and sign-off", "ask": "The launch or print date, when concepts and each revision round are due, the one person who signs off, and when final files are needed."}
+    ]
+  },
+  "tracker": {
+    "stages": ["enquiry", "quoted", "booked", "brief approved", "concepts presented", "in revisions", "signed off", "paid"]
+  },
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 50,
+    "terms_days": 14,
+    "tax_label": "Tax",
+    "tax_percent": 0,
+    "notes": "A 50% deposit books the project into the schedule. The balance is due at sign-off: final files are released, and ownership of the chosen design passes to you, when it is paid in full."
+  },
+  "prospecting": {
+    "ideal_client": "Small and growing businesses at a moment that calls for new design: about to launch, opening a second site, moving from a market stall into retail, adding a product range, or outgrowing a logo the founder made. Founder-led, roughly 1 to 50 people, with a good product or service and a brand or pack that does not yet look like it.",
+    "sectors": {
+      "food-drink": {"label": "Food and drink producers", "queries": ["small batch food brand launching in retail", "independent drinks brand new product range"]},
+      "hospitality": {"label": "Cafes, restaurants and bars", "queries": ["new independent restaurant opening soon", "independent coffee shop opening second location"]},
+      "beauty-wellness": {"label": "Beauty, skincare and wellness", "queries": ["new independent skincare brand launch", "wellness startup new product launch"]},
+      "home-lifestyle": {"label": "Homeware, gifts and lifestyle products", "queries": ["independent homeware brand new collection", "new gift brand launch independent maker"]},
+      "clinics-fitness": {"label": "Clinics, fitness and wellbeing studios", "queries": ["new boutique fitness studio opening", "independent clinic opening new location"]},
+      "startups": {"label": "Early-stage startups", "queries": ["startup raises seed funding round", "new consumer startup launches this month"]}
+    },
+    "sources": [
+      {"id": "crowdfunding", "how": "Live and recently funded product campaigns on crowdfunding sites: a funded product needs an identity and packaging before it ships."},
+      {"id": "funding-news", "how": "Startup and local business press about seed rounds and grants: new money is often followed by a proper identity."},
+      {"id": "openings", "how": "Local news and listings of businesses opening soon or adding a site: new cafes, shops, clinics and studios need signs, menus and print."},
+      {"id": "trade-fairs", "how": "Exhibitor lists of consumer and trade fairs in the sector, especially first-time exhibitors and newcomer areas."},
+      {"id": "accelerators", "how": "Cohort lists of accelerators, incubators and retailers' open calls for young brands."},
+      {"id": "markets", "how": "Trader lists of makers' markets and food markets: stallholders moving into shops need packaging that works on a shelf."},
+      {"id": "awards", "how": "Shortlists and winners of small-business and product awards from the last twelve months, where the product is ahead of the brand."},
+      {"id": "search-snippets", "how": "Instagram profiles as they appear in web search results. Read the snippet only; never open the social network itself."}
+    ],
+    "exclude": [
+      "Businesses with an in-house design team or a retained agency",
+      "Design studios, agencies, printers and freelance designers",
+      "Anyone who is already a client or has already been contacted",
+      "Businesses that rebranded or changed their packaging in the last twelve months",
+      "Franchisees and resellers who must use a parent company's brand",
+      "Businesses whose identity and packaging are already strong and consistent"
+    ],
+    "opener_max_chars": 600
+  },
+  "news": {
+    "title": "Brand and design digest",
+    "topics": [
+      "Brand identity and rebrand case studies, and what they teach",
+      "Packaging design, materials and labelling rules",
+      "Typefaces, type foundries and font licensing",
+      "Design tools such as Figma, Adobe Creative Cloud and Canva, and what changes in them",
+      "AI in design work, and what it means for copyright and client files",
+      "Social platform format and size changes that affect templates"
+    ],
+    "feeds": [
+      {"name": "Creative Boom", "url": "https://www.creativeboom.com/feed/"},
+      {"name": "It's Nice That", "url": "https://feeds.feedburner.com/itsnicethat/SlXC"},
+      {"name": "BP&O", "url": "https://bpando.org/feed/"},
+      {"name": "Packaging of the World", "url": "https://packagingoftheworld.com/feed"},
+      {"name": "Creative Bloq", "url": "https://www.creativebloq.com/feeds.xml"}
+    ],
+    "items": 6
+  },
+  "marketing": {
+    "audience": "Founders and marketing leads of small and growing businesses who are deciding how to get a logo, a brand identity, packaging or marketing design made: what it costs, what to prepare, how the process runs and what they own at the end.",
+    "post_types": [
+      {"id": "how-to", "what": "A practical guide to one design decision a business owner has to make, with the steps and the reasons."},
+      {"id": "pricing-guide", "what": "What a kind of design project costs and why, with the factors that move the price up or down."},
+      {"id": "formats-and-specs", "what": "The file formats, sizes or print requirements for one use, such as a social platform, a print method or a label, quoted from the platform's or printer's own guidance with the date checked."},
+      {"id": "behind-the-design", "what": "How one kind of design work is done: the stages, the decisions, common mistakes."},
+      {"id": "trend-watch", "what": "One trend in branding or packaging from this week's digest and what a small business can take from it."}
+    ],
+    "schedule": {"Tue": "how-to", "Fri": "pricing-guide"},
+    "pillar_pages": [
+      {"slug": "brand-identity", "title": "Logo and brand identity design", "keyword": "brand identity design studio"},
+      {"slug": "packaging-design", "title": "Packaging design", "keyword": "packaging design studio"},
+      {"slug": "brand-guidelines", "title": "Brand guidelines", "keyword": "brand guidelines design"},
+      {"slug": "social-media-design", "title": "Marketing and social media design", "keyword": "social media design templates"}
+    ]
+  }
+}

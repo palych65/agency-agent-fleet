@@ -1,0 +1,136 @@
+{
+  "id": "web-agency",
+  "name": "Web design and development agency",
+  "summary": "An agency that designs and builds websites for small and growing businesses: brochure and service sites, online shops, landing pages, redesigns and migrations, plus monthly care plans. Leads arrive by Instagram DM and email, every project starts with a website brief, and work is quoted per project.",
+  "agency": {
+    "name": "Example Web",
+    "owner": "Alex",
+    "website": "https://example.com",
+    "email_signoff": "Alex\nExample Web",
+    "currency": "USD",
+    "currency_symbol": "$",
+    "language": "en"
+  },
+  "services": [
+    {"id": "landing-page", "name": "Landing page", "unit": "per page", "price": 1200, "description": "One focused page for a campaign, a product or a sign-up: layout, design, build and a form connected to your email or booking tool. Two rounds of design changes included."},
+    {"id": "brochure-site", "name": "Brochure or service website", "unit": "per project", "price": 4500, "description": "A site of up to 8 pages for a service business: sitemap, design, build on a content management system you can edit yourself, contact forms and on-page SEO basics. Two rounds of design changes included."},
+    {"id": "online-shop", "name": "Online shop", "unit": "per project", "price": 7500, "description": "A shop on a hosted e-commerce platform or WooCommerce: design, up to 50 products loaded, payments, shipping and tax settings, and order emails. Platform fees and paid apps are billed to you by their providers."},
+    {"id": "redesign", "name": "Redesign and migration", "unit": "per project", "price": 6000, "description": "A new design and build for an existing site of up to 15 pages: content moved across, a redirect for every old address, and a check of search and analytics after launch."},
+    {"id": "care-plan", "name": "Monthly care plan", "unit": "month", "price": 150, "description": "Software updates, daily backups, uptime and security monitoring, and up to one hour of small changes each month. Hosting is quoted separately or stays on your own account."},
+    {"id": "audit", "name": "Website audit", "unit": "per site", "price": 650, "description": "A written review of an existing site: speed, mobile layout, accessibility basics, on-page SEO and tracking, with a short list of what to fix first."},
+    {"id": "support-hour", "name": "Changes and support by the hour", "unit": "hour", "price": 95, "description": "Small changes, fixes and additions to a live site outside a care plan, and extra rounds of changes beyond those included in a project. Billed in half-hour steps."}
+  ],
+  "lead": {
+    "keywords": ["price", "pricing", "prices", "quote", "cost", "rate", "rates", "budget", "website", "site", "web", "webpage", "homepage", "redesign", "rebuild", "revamp", "landing", "shop", "store", "ecommerce", "wordpress", "shopify", "webflow", "woocommerce", "hosting", "domain", "launch", "migrate", "migration", "maintenance", "developer", "designer", "build", "seo"],
+    "qualify": [
+      "What the business does and who its customers are",
+      "Whether this is a new site, a redesign of an existing one or changes to a live site, with the current address if there is one",
+      "What the site has to do: bring enquiries, take bookings, sell products, support a launch",
+      "Roughly how many pages or products, and any features they already know they need: shop, booking, members' area, more than one language",
+      "Who will supply the text and images, and whether they exist yet",
+      "The date they want to be live by and what is driving it",
+      "The budget range they have in mind"
+    ],
+    "not_leads": [
+      "Developers, designers and freelancers looking for work or offering white-label services",
+      "Suppliers pitching their own services: SEO packages, link building, guest posts, hosting, lead lists, software",
+      "Requests to build for free, for equity or for a share of future sales",
+      "Domain renewal notices, 'we found errors on your site' emails, giveaways and obvious spam",
+      "Students asking for help with coursework, and personal chat that is not about a project"
+    ],
+    "reply_limit": 15,
+    "reply_delay_seconds": [40, 180]
+  },
+  "onboarding": {
+    "document": "Website brief",
+    "sections": [
+      {"id": "overview", "title": "The business and the site's job", "ask": "What the business does, why the site is being built or rebuilt now, and the one or two things a visitor should do on it: call, book, buy, sign up."},
+      {"id": "audience", "title": "Audience", "ask": "Who the site is for, what they are looking for when they arrive, where they come from (search, social, word of mouth, ads) and what would stop them getting in touch."},
+      {"id": "sitemap", "title": "Sitemap and page list", "ask": "Every page as its own line: name, purpose, and whether its content is new, moved from the current site or still to be written. Navigation order and anything that sits in the footer."},
+      {"id": "content", "title": "Content and who supplies it", "ask": "Text, photos, logo files, product data and legal pages: who provides each item, in what form and by which date. Anything the agency is asked to write or source is named here."},
+      {"id": "design", "title": "Design direction", "ask": "Existing brand colours, fonts and logo, the tone the site should have, and the reference sites the client sent or named with what they liked about each. Only real references: never describe one that was not provided."},
+      {"id": "features", "title": "Features and integrations", "ask": "Each function the site needs and the tool behind it where known: forms, booking, payments, shop, newsletter sign-up, maps, languages, analytics, any system it must connect to."},
+      {"id": "accesses", "title": "Domain, hosting and accesses", "ask": "Where the domain is registered, where the site and email are hosted, the platform chosen for the new site, and which accounts the agency needs to be added to. Account names and holders only, never passwords."},
+      {"id": "seo", "title": "SEO and redirects", "ask": "For a redesign: the current pages that bring visitors, the old addresses that must keep working and where each will redirect. For any site: the main search terms the client cares about and the page meant to answer each."},
+      {"id": "timeline", "title": "Timeline and sign-off", "ask": "Who signs off the design and the finished site, how many rounds of changes are included, when content is due, and the target launch date or window."}
+    ]
+  },
+  "tracker": {
+    "stages": ["enquiry", "quoted", "booked", "brief approved", "design approved", "in build", "in review", "launched", "paid"]
+  },
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 50,
+    "terms_days": 14,
+    "tax_label": "Tax",
+    "tax_percent": 0,
+    "notes": "A 50% deposit books the project and the balance is due when the site goes live; larger projects add a stage payment at design sign-off. Care plans are billed monthly in advance, and hosting, domains and paid licences are not included unless listed."
+  },
+  "prospecting": {
+    "ideal_client": "Small and growing businesses that are about to need a new or better website: opening a new location, launching a product or service line, rebranding, starting to sell online, or outgrowing a site they put together themselves. Owner-led, roughly 2 to 50 people, with a real offer and a public sign that something is changing in the next few months.",
+    "sectors": {
+      "hospitality": {"label": "Restaurants, cafes and venues", "queries": ["new independent restaurant opening soon", "independent cafe opening second location"]},
+      "trades-home-services": {"label": "Trades and home services", "queries": ["family building firm opens new showroom", "local home services company expands new branch"]},
+      "health-wellness": {"label": "Clinics, studios and wellness", "queries": ["new physiotherapy clinic opening", "independent fitness studio opening new site"]},
+      "professional-services": {"label": "Professional services", "queries": ["new accountancy practice launches", "law firm rebrand new name announced"]},
+      "independent-retail": {"label": "Independent shops and makers", "queries": ["independent shop to start selling online", "new independent store opening this year"]},
+      "charities-community": {"label": "Charities and community organisations", "queries": ["local charity rebrand new name announced", "community organisation awarded grant new programme"]}
+    },
+    "sources": [
+      {"id": "new-openings", "how": "Local business news and 'opening soon' coverage: a new location needs new pages, booking or a whole site before the doors open."},
+      {"id": "rebrand-press", "how": "Trade press and local news about rebrands, mergers, new names and new service lines: the website has to carry the change."},
+      {"id": "business-directories", "how": "New member lists of chambers of commerce, business associations and local business networks."},
+      {"id": "awards", "how": "Shortlists and winners of local and small-business awards from the last twelve months."},
+      {"id": "trade-fairs", "how": "Exhibitor lists of trade shows and local business expos, especially first-time exhibitors."},
+      {"id": "funding-news", "how": "Public announcements of small-business grants, accelerator cohorts and funding rounds: growth money is often followed by a new site."},
+      {"id": "job-adverts", "how": "Public job adverts for a first marketing hire: a business hiring its first marketer usually reworks its site within months."},
+      {"id": "search-snippets", "how": "Social profiles as they appear in web search results. Read the snippet only; never open the social network itself."}
+    ],
+    "exclude": [
+      "Businesses with an in-house web team or a retained agency",
+      "Other agencies, freelancers, web designers and resellers",
+      "Anyone who is already a client or has already been contacted",
+      "Franchise branches and chain outlets whose website is run by a head office",
+      "Businesses with no public sign of a change coming: nothing opening, launching, moving or being renamed",
+      "Businesses that launched a new site in the last twelve months"
+    ],
+    "opener_max_chars": 600
+  },
+  "news": {
+    "title": "Web design and development digest",
+    "topics": [
+      "Web design and user experience practice for small business sites",
+      "Platform releases and changes: WordPress, Shopify, Webflow and other site builders",
+      "Site speed, Core Web Vitals and browser features that change how sites are built",
+      "Search changes that affect how small business sites are found",
+      "Accessibility, privacy and cookie rules that site owners have to act on",
+      "AI tools in design, build and content"
+    ],
+    "feeds": [
+      {"name": "Smashing Magazine", "url": "https://www.smashingmagazine.com/feed/"},
+      {"name": "CSS-Tricks", "url": "https://css-tricks.com/feed/"},
+      {"name": "WordPress News", "url": "https://wordpress.org/news/feed/"},
+      {"name": "Search Engine Journal", "url": "https://www.searchenginejournal.com/feed/"},
+      {"name": "Nielsen Norman Group", "url": "https://www.nngroup.com/feed/rss/"}
+    ],
+    "items": 6
+  },
+  "marketing": {
+    "audience": "Owners and marketing leads of small and growing businesses who are deciding how to get a website built or rebuilt: what it costs, what to prepare, which platform suits them and what looking after a site involves once it is live.",
+    "post_types": [
+      {"id": "how-to", "what": "A practical guide to one decision a business has to make about its website, with the steps and the reasons."},
+      {"id": "pricing-guide", "what": "What a kind of website or service costs and why, with the factors that move the price up or down and the running costs that come on top."},
+      {"id": "platform-guide", "what": "How one website platform or tool suits a kind of business: what it does well, what it costs to run and where its limits are, checked against the provider's own pages with the date."},
+      {"id": "behind-the-build", "what": "How one part of a web project is done: a sitemap, a redirect map, a launch checklist, with the common mistakes."},
+      {"id": "trend-watch", "what": "One change in design, search or platforms from this week's digest and what a small business should do about it."}
+    ],
+    "schedule": {"Tue": "how-to", "Fri": "pricing-guide"},
+    "pillar_pages": [
+      {"slug": "web-design", "title": "Web design for small businesses", "keyword": "small business web design"},
+      {"slug": "ecommerce-websites", "title": "Online shops and e-commerce websites", "keyword": "ecommerce website design"},
+      {"slug": "website-redesign", "title": "Website redesign and migration", "keyword": "website redesign services"},
+      {"slug": "website-care-plans", "title": "Website care plans and maintenance", "keyword": "website maintenance plan"}
+    ]
+  }
+}

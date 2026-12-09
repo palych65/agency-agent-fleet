@@ -1,0 +1,28 @@
+{
+  "name": "Your Agency",
+  "owner": "Your first name",
+  "website": "https://your-site.example",
+  "email_signoff": "Your first name\nYour Agency",
+  "address": "Street, City, Postcode, Country",
+  "payment_details": "Bank: ...\nAccount name: ...\nAccount number: ...\nReference: the invoice number",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "language": "en",
+  "invoice": {
+    "prefix": "INV-",
+    "start": 1,
+    "deposit_percent": 50,
+    "terms_days": 14,
+    "tax_label": "Tax",
+    "tax_percent": 0
+  },
+  "services_example": [
+    {
+      "id": "example-service",
+      "name": "Replace with your services",
+      "unit": "per project",
+      "price": 1000,
+      "description": "One line a client would understand. Rename this key to \"services\" to replace the preset's example price list with your own."
+    }
+  ]
+}

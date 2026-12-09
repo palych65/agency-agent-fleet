@@ -1,0 +1,18 @@
+# secrets and local identity
+.env
+.env.*
+!.env.example
+agency.json
+
+# everything the fleet learns or produces at run time (clients, messages, invoices, drafts)
+data/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# os
+.DS_Store
